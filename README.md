@@ -1,4 +1,5 @@
 # IA e Medicina: A Revolução do Diagnóstico à Cirurgia Remota
+## link notebooklm: https://abre.ai/orC0
 # Inteligência Artificial na Saúde: Transformação e Desafios
 
 A **inteligência artificial (IA)** deixou de ser um conceito futurista e já está transformando a saúde no Brasil, apoiando decisões clínicas, reduzindo riscos e melhorando a eficiência operacional. Ela é definida como ferramentas e programas que emulam funções cognitivas humanas, analisando grandes volumes de dados para identificar padrões e fornecer suporte à tomada de decisões.
